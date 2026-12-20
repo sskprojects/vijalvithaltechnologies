@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vijay Vithal Technologies – Solar Panels, Water Heaters, Inverters & Batteries</title>
+<meta name="claude:search" content="Business website for Vijay Vithal Technologies, a shop selling solar panels, solar water heaters, inverters and batteries. Browse a scrolling product catalogue, open product details, build an enquiry list, estimate solar savings, read customer testimonials and chat on WhatsApp. Looks like a modern solar retail storefront.">
+<style>
+:root{--bg:#fff;--bg2:#f4f7f2;--card:#fff;--tx:#14201a;--mu:#5b6b62;--br:#dfe8e0;--pr:#e8890c;--pr2:#c96f00;--gr:#12803c;--dk:#0e2a1e;--wa:#25d366;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1510;--bg2:#101d16;--card:#14251c;--tx:#eaf3ec;--mu:#98ab9f;--br:#23382c;--dk:#07100b}}
+:root[data-theme="dark"]{--bg:#0b1510;--bg2:#101d16;--card:#14251c;--tx:#eaf3ec;--mu:#98ab9f;--br:#23382c;--dk:#07100b}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:calc(76px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6}
+.w{max-width:1180px;margin:auto;padding:0 20px}
+h1,h2,h3{line-height:1.15;margin:0}
+section{padding:80px 0}
+.tag{color:var(--pr);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.78rem}
+h2{font-size:clamp(1.7rem,3.5vw,2.5rem);margin:8px 0 12px}
+.sub{color:var(--mu);max-width:620px;margin:0 0 36px}
+.btn{display:inline-flex;align-items:center;gap:8px;border:0;border-radius:12px;padding:12px 20px;font-weight:700;font-size:.95rem;cursor:pointer;text-decoration:none;transition:.2s;font-family:inherit}
+.btn:active{transform:scale(.96)}
+.b1{background:var(--pr);color:#fff}.b1:hover{background:var(--pr2);transform:translateY(-2px)}
+.b2{background:transparent;color:var(--tx);border:1.5px solid var(--br)}.b2:hover{border-color:var(--pr);color:var(--pr)}
+.bw{background:var(--wa);color:#073b1c}.bw:hover{filter:brightness(.93);transform:translateY(-2px)}
+header{position:fixed;top:0;left:0;right:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--br);padding-top:env(safe-area-inset-top,0px)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.05rem;text-decoration:none;color:var(--tx)}
+.logo i{width:38px;height:38px;border-radius:11px;background:linear-gradient(135deg,#f6b21a,#e8590c);display:grid;place-items:center;font-style:normal}
+.logo small{display:block;font-size:.62rem;color:var(--mu);font-weight:600;letter-spacing:.1em}
+nav ul{display:flex;gap:6px;list-style:none;margin:0;padding:0}
+nav a{padding:8px 13px;border-radius:9px;text-decoration:none;color:var(--mu);font-weight:600;font-size:.92rem;transition:.2s}
+nav a:hover,nav a.on{color:var(--pr);background:var(--bg2)}
+.acts{display:flex;gap:8px;align-items:center}
+.ib{width:40px;height:40px;border-radius:11px;border:1px solid var(--br);background:var(--card);color:var(--tx);cursor:pointer;font-size:1.05rem;position:relative}
+.ib:hover{border-color:var(--pr)}
+.cnt{position:absolute;top:-6px;right:-6px;background:var(--pr);color:#fff;font-size:.68rem;min-width:18px;height:18px;border-radius:9px;display:grid;place-items:center;font-weight:700}
+.burger{display:none}
+@media(max-width:860px){.burger{display:block}nav{position:fixed;top:calc(68px + env(safe-area-inset-top,0px));left:0;right:0;background:var(--bg);border-bottom:1px solid var(--br);max-height:0;overflow:hidden;transition:.3s}nav.open{max-height:380px}nav ul{flex-direction:column;padding:12px 20px}.hide-m{display:none}}
+.hero{padding:calc(140px + env(safe-area-inset-top,0px)) 0 70px;background:radial-gradient(900px 400px at 85% 0,rgba(246,178,26,.22),transparent),var(--bg2)}
+.hg{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+@media(max-width:860px){.hg{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(2.2rem,5.2vw,3.8rem);letter-spacing:-.02em}
+.hero h1 span{color:var(--pr)}
+.hero p{color:var(--mu);font-size:1.1rem;margin:18px 0 26px;max-width:520px}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+.stats{display:flex;gap:32px;margin-top:36px;flex-wrap:wrap}
+.stats b{display:block;font-size:1.9rem;color:var(--pr)}.stats span{color:var(--mu);font-size:.85rem}
+.hv{aspect-ratio:1;border-radius:28px;background:linear-gradient(160deg,#0e2a1e,#14532d);position:relative;overflow:hidden;display:grid;place-items:center;box-shadow:0 30px 60px -20px rgba(0,0,0,.4)}
+.sun{position:absolute;top:8%;right:10%;width:90px;height:90px;border-radius:50%;background:radial-gradient(#ffd75e,#f59f0b);box-shadow:0 0 0 18px rgba(255,200,60,.15),0 0 0 40px rgba(255,200,60,.08);animation:pulse 4s infinite}
+@keyframes pulse{50%{transform:scale(1.08)}}
+.hv svg{width:80%;position:relative}
+.trust{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.tr{background:var(--card);border:1px solid var(--br);border-radius:16px;padding:20px}
+.tr b{display:block;margin:6px 0 2px}.tr p{margin:0;color:var(--mu);font-size:.9rem}.tr .e{font-size:1.6rem}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.chip{padding:8px 16px;border-radius:99px;border:1px solid var(--br);background:var(--card);color:var(--tx);cursor:pointer;font-weight:600;font-size:.88rem;font-family:inherit;transition:.2s}
+.chip.on,.chip:hover{background:var(--pr);color:#fff;border-color:var(--pr)}
+.cat{position:relative}
+.track{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 4px 22px;scrollbar-width:thin}
+.card{flex:0 0 285px;scroll-snap-align:start;background:var(--card);border:1px solid var(--br);border-radius:20px;overflow:hidden;transition:.25s;display:flex;flex-direction:column;animation:in .4s both}
+@keyframes in{from{opacity:0;transform:translateY(14px)}}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 36px -16px rgba(0,0,0,.3);border-color:var(--pr)}
+.ph{height:170px;display:grid;place-items:center;position:relative}
+.ph svg{width:120px}
+.badge{position:absolute;top:12px;left:12px;background:var(--dk);color:#fff;font-size:.7rem;padding:4px 10px;border-radius:99px;font-weight:700}
+.cb{padding:18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.cb small{color:var(--pr);font-weight:700;text-transform:uppercase;font-size:.7rem;letter-spacing:.08em}
+.cb h3{font-size:1.05rem}.cb p{margin:0;color:var(--mu);font-size:.87rem;flex:1}
+.pr{font-weight:800;font-size:1.1rem}
+.ca{display:flex;gap:8px}.ca .btn{padding:10px 14px;font-size:.85rem;flex:1;justify-content:center}
+.arr{position:absolute;top:42%;width:44px;height:44px;border-radius:50%;border:1px solid var(--br);background:var(--card);color:var(--tx);cursor:pointer;font-size:1.2rem;z-index:2;box-shadow:0 6px 16px rgba(0,0,0,.2)}
+.arr:hover{background:var(--pr);color:#fff}.arr.l{left:-12px}.arr.r{right:-12px}
+@media(max-width:700px){.arr{display:none}}
+.calc{background:var(--dk);color:#eaf3ec;border-radius:28px;padding:44px;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+@media(max-width:800px){.calc{grid-template-columns:1fr;padding:28px}}
+.calc p{color:#9fb8a8}
+.calc input[type=range]{width:100%;accent-color:var(--pr);height:30px}
+.res{background:rgba(255,255,255,.07);border-radius:18px;padding:24px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.res b{display:block;font-size:1.6rem;color:#ffb84d}.res span{font-size:.8rem;color:#9fb8a8}
+.tw{position:relative;overflow:hidden}
+.ts{display:flex;transition:transform .5s}
+.t{flex:0 0 100%;padding:4px}
+.tc{background:var(--card);border:1px solid var(--br);border-radius:22px;padding:32px;max-width:760px;margin:auto;text-align:center}
+.tc q{display:block;font-size:1.1rem;margin:12px 0 20px;quotes:none}
+.av{width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,#f6b21a,#e8590c);color:#fff;font-weight:800;display:grid;place-items:center;margin:auto}
+.st{color:#f5a50a;letter-spacing:3px}
+.dots{display:flex;gap:8px;justify-content:center;margin-top:20px}
+.dots button{width:10px;height:10px;border-radius:50%;border:0;background:var(--br);cursor:pointer;padding:0;transition:.2s}
+.dots button.on{background:var(--pr);width:28px;border-radius:6px}
+.cg{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+@media(max-width:800px){.cg{grid-template-columns:1fr}}
+.f{display:grid;gap:14px}
+.f input,.f select,.f textarea{width:100%;padding:13px 14px;border-radius:12px;border:1.5px solid var(--br);background:var(--card);color:var(--tx);font:inherit}
+.f input:focus,.f select:focus,.f textarea:focus{outline:none;border-color:var(--pr)}
+.f .er{border-color:#d93025}
+.ci{display:grid;gap:14px;align-content:start}
+.ci div{background:var(--card);border:1px solid var(--br);border-radius:14px;padding:16px}
+footer{background:var(--dk);color:#9fb8a8;padding:36px 0;text-align:center;font-size:.9rem}
+footer b{color:#fff}
+.fw{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:60;display:flex;flex-direction:column;gap:10px;align-items:flex-end}
+.wab{width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 8px 24px rgba(37,211,102,.5);text-decoration:none;font-size:1.7rem;animation:pulse 2.5s infinite}
+.up{opacity:0;pointer-events:none;transition:.3s}.up.show{opacity:1;pointer-events:auto}
+.mo{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:80;display:none;align-items:center;justify-content:center;padding:16px}
+.mo.open{display:flex}
+.md{background:var(--bg);border-radius:24px;max-width:760px;width:100%;max-height:90vh;overflow:auto;position:relative;animation:in .3s}
+.mg{display:grid;grid-template-columns:.8fr 1.2fr}
+@media(max-width:700px){.mg{grid-template-columns:1fr}}
+.mp{display:grid;place-items:center;min-height:220px}.mp svg{width:150px}
+.mi{padding:28px}
+.x{position:absolute;top:12px;right:12px;z-index:2}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:.9rem}td{padding:8px 0;border-bottom:1px solid var(--br)}td:first-child{color:var(--mu);width:42%}
+.dr{position:fixed;top:0;right:0;bottom:0;width:min(400px,100%);background:var(--bg);z-index:90;transform:translateX(100%);transition:.35s;padding:22px;display:flex;flex-direction:column;box-shadow:-10px 0 40px rgba(0,0,0,.3)}
+.dr.open{transform:none}
+.dl{flex:1;overflow:auto;margin:14px 0}
+.di{display:flex;justify-content:space-between;align-items:center;padding:12px;border:1px solid var(--br);border-radius:12px;margin-bottom:8px;gap:8px}
+.di button{background:none;border:0;color:#d93025;cursor:pointer;font-weight:700}
+#toasts{position:fixed;top:calc(80px + env(safe-area-inset-top,0px));right:16px;z-index:100;display:grid;gap:8px}
+.ty{background:var(--dk);color:#fff;padding:12px 18px;border-radius:12px;border-left:4px solid var(--pr);box-shadow:0 10px 30px rgba(0,0,0,.35);animation:in .3s;font-size:.9rem;max-width:300px}
+.ty.ok{border-color:var(--wa)}.ty.err{border-color:#d93025}
+.rv{opacity:0;transform:translateY(24px);transition:.7s}.rv.v{opacity:1;transform:none}
+</style>
+</head>
+<body>
+<div id="toasts" aria-live="polite"></div>
+<header><div class="w nav">
+<a class="logo" href="#home"><i>☀️</i><span>Vijay Vithal<small>TECHNOLOGIES</small></span></a>
+<nav id="nav"><ul>
+<li><a href="#home" class="on">Home</a></li><li><a href="#why">Why Us</a></li><li><a href="#products">Products</a></li><li><a href="#savings">Savings</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+<div class="acts">
+<button class="ib" id="theme" title="Toggle theme">🌓</button>
+<button class="ib" id="enqBtn" title="Enquiry list">🛒<span class="cnt" id="cnt">0</span></button>
+<a class="btn bw hide-m" href="#" data-wa="Hello Vijay Vithal Technologies, I would like to know more about your solar products.">💬 Text on WhatsApp</a>
+<button class="ib burger" id="burger" aria-label="Menu">☰</button>
+</div></div></header>
+
+<section class="hero" id="home"><div class="w hg">
+<div>
+<span class="tag">Clean energy · Lower bills</span>
+<h1 style="margin-top:12px">Power your home with <span>the sun.</span></h1>
+<p>Vijay Vithal Technologies supplies and installs premium solar panels, solar water heaters, inverters and batteries, with honest advice and reliable after-sales service.</p>
+<div class="row">
+<a class="btn b1" href="#products">Browse Products →</a>
+<a class="btn bw" href="#" data-wa="Hello! I want a free site visit and quote for solar.">💬 Text on WhatsApp</a>
+</div>
+<div class="stats"><div><b data-n="1500">0</b><span>Happy customers</span></div><div><b data-n="12">0</b><span>Years of experience</span></div><div><b data-n="25">0</b><span>Year panel warranty</span></div></div>
+</div>
+<div class="hv"><div class="sun"></div>
+<svg viewBox="0 0 300 220"><g fill="#1d4ed8" stroke="#93c5fd" stroke-width="2"><path d="M40 170l50-90h170l-50 90z"/></g><g stroke="#93c5fd" stroke-width="1.5"><path d="M72 120h170M56 145h170M120 80l-35 90M165 80l-30 90M210 80l-25 90"/></g><path d="M110 170v35M200 170v35" stroke="#cbd5e1" stroke-width="6"/></svg></div>
+</div></section>
+
+<section id="why"><div class="w rv">
+<span class="tag">Why choose us</span><h2>Trusted by homes, shops & industries</h2>
+<p class="sub">Everything under one roof, from site survey to installation and servicing.</p>
+<div class="trust">
+<div class="tr"><div class="e">✅</div><b>Genuine Brands</b><p>Authorised, warranty-backed products only.</p></div>
+<div class="tr"><div class="e">🔧</div><b>Expert Installation</b><p>Certified technicians and neat, safe wiring.</p></div>
+<div class="tr"><div class="e">💰</div><b>Best Value</b><p>Transparent pricing with no hidden costs.</p></div>
+<div class="tr"><div class="e">🛟</div><b>After-sales Care</b><p>Quick support and annual maintenance plans.</p></div>
+</div></div></section>
+
+<section id="products" style="background:var(--bg2)"><div class="w rv">
+<span class="tag">Our catalogue</span><h2>Solar & power backup products</h2>
+<p class="sub">Scroll through our range. Tap “View more” for full details or add items to your enquiry list.</p>
+<div class="chips" id="chips"></div>
+<div class="cat"><button class="arr l" id="pl" aria-label="Previous">‹</button><div class="track" id="track"></div><button class="arr r" id="pn" aria-label="Next">›</button></div>
+</div></section>
+
+<section id="savings"><div class="w rv"><div class="calc">
+<div><span class="tag">Solar savings estimator</span><h2 style="color:#fff">See how much you can save</h2>
+<p>Move the slider to your average monthly electricity bill.</p>
+<label style="font-weight:700">Monthly bill: <span id="bv" style="color:#ffb84d">₹3,000</span></label>
+<input type="range" id="bill" min="500" max="20000" step="250" value="3000">
+<button class="btn b1" id="calcWa" style="margin-top:10px">Get exact quote →</button></div>
+<div class="res"><div><b id="r1">–</b><span>Suggested system</span></div><div><b id="r2">–</b><span>Yearly savings</span></div><div><b id="r3">–</b><span>Payback period</span></div><div><b id="r4">–</b><span>CO₂ saved / year</span></div></div>
+</div></div></section>
+
+<section id="reviews" style="background:var(--bg2)"><div class="w rv" style="text-align:center">
+<span class="tag">Testimonials</span><h2>What our customers say</h2><p class="sub" style="margin-inline:auto">Real feedback from families and businesses we have powered.</p>
+<div class="tw"><div class="ts" id="ts"></div></div><div class="dots" id="dots"></div>
+</div></section>
+
+<section id="contact"><div class="w cg rv">
+<div><span class="tag">Get in touch</span><h2>Request a free quote</h2><p class="sub">Fill the form and we will continue the chat on WhatsApp.</p>
+<form class="f" id="form" novalidate>
+<input id="fn" placeholder="Your name" autocomplete="name">
+<input id="fp" placeholder="Phone number" inputmode="tel" autocomplete="tel">
+<select id="fi"><option>Solar Panels</option><option>Solar Water Heater</option><option>Inverter</option><option>Battery</option></select>
+<textarea id="fm" rows="3" placeholder="Tell us your requirement"></textarea>
+<button class="btn bw" type="submit">💬 Send on WhatsApp</button></form></div>
+<div class="ci"><div>📍 <b>Visit our store</b><br><span style="color:var(--mu)">Your shop address here</span></div><div>📞 <b>Call us</b><br><span style="color:var(--mu)">+91 99999 99999</span></div><div>🕘 <b>Hours</b><br><span style="color:var(--mu)">Mon–Sat, 9:30 AM – 7:30 PM</span></div></div>
+</div></section>
+<footer><div class="w"><b>Vijay Vithal Technologies</b><br>Solar panels · Solar water heaters · Inverters · Batteries<br>© 2026 All rights reserved.</div></footer>
+
+<div class="fw"><button class="ib up" id="up" aria-label="Back to top">↑</button><a class="wab" href="#" data-wa="Hello Vijay Vithal Technologies!" aria-label="WhatsApp">💬</a></div>
+
+<div class="mo" id="mo"><div class="md"><button class="ib x" id="mx">✕</button><div class="mg"><div class="mp" id="mp"></div><div class="mi" id="mi"></div></div></div></div>
+<aside class="dr" id="dr"><div style="display:flex;justify-content:space-between;align-items:center"><h3>Enquiry list</h3><button class="ib" id="dx">✕</button></div><div class="dl" id="dl"></div><button class="btn bw" id="dsend" style="justify-content:center">💬 Send list on WhatsApp</button></aside>
+
+<script>
+const PH="919999999999"; // replace with the shop's WhatsApp number (country code + number)
+const ic={
+sp:'<svg viewBox="0 0 120 90"><path d="M12 72l16-50h80l-16 50z" fill="#1d4ed8" stroke="#93c5fd" stroke-width="2"/><path d="M28 47h78M20 60h78M50 22l-12 50M78 22l-10 50" stroke="#93c5fd"/></svg>',
+wh:'<svg viewBox="0 0 120 90"><rect x="30" y="8" width="60" height="58" rx="30" fill="#e5e7eb" stroke="#9ca3af" stroke-width="3"/><rect x="38" y="66" width="44" height="14" fill="#9ca3af"/><path d="M60 22c10 12 12 20 0 32-12-12-10-20 0-32z" fill="#f97316"/></svg>',
+iv:'<svg viewBox="0 0 120 90"><rect x="22" y="12" width="76" height="66" rx="8" fill="#334155" stroke="#94a3b8" stroke-width="3"/><rect x="34" y="24" width="52" height="20" rx="3" fill="#22c55e"/><circle cx="42" cy="62" r="6" fill="#f59e0b"/><circle cx="62" cy="62" r="6" fill="#94a3b8"/><path d="M76 56l-4 10h8l-4 10" stroke="#fde047" stroke-width="3" fill="none"/></svg>',
+bt:'<svg viewBox="0 0 120 90"><rect x="18" y="24" width="84" height="52" rx="6" fill="#0f766e" stroke="#5eead4" stroke-width="3"/><rect x="34" y="14" width="14" height="10" fill="#5eead4"/><rect x="72" y="14" width="14" height="10" fill="#5eead4"/><path d="M64 34l-12 20h12l-6 16 18-24H64z" fill="#fde047"/></svg>'};
+const bg={sp:"#dbeafe",wh:"#ffedd5",iv:"#e2e8f0",bt:"#ccfbf1"};
+const cats={sp:"Solar Panels",wh:"Solar Water Heaters",iv:"Inverters",bt:"Batteries"};
+const P=[
+{id:1,c:"sp",n:"Mono PERC Solar Panel 540W",d:"High-efficiency mono PERC panel for homes and shops.",p:"From ₹14,500",b:"Best Seller",s:[["Power","540 Wp"],["Efficiency","21%+"],["Warranty","25-yr performance"],["Best for","Home / Commercial"]]},
+{id:2,c:"sp",n:"Bifacial Solar Panel 590W",d:"Collects light from both sides for extra generation.",p:"From ₹17,800",b:"Premium",s:[["Power","590 Wp"],["Efficiency","22%+"],["Warranty","30-yr performance"],["Best for","Rooftop / Farms"]]},
+{id:3,c:"sp",n:"Complete 3 kW Rooftop Kit",d:"Panels, on-grid inverter, structure and wiring included.",p:"Get quote",b:"Full Kit",s:[["Capacity","3 kW"],["Generation","~12 units/day"],["Includes","Panels, inverter, structure"],["Install","1–3 days"]]},
+{id:4,c:"wh",n:"Solar Water Heater 100 LPD",d:"Evacuated tube heater, ideal for a family of 3–4.",p:"From ₹18,500",b:"Popular",s:[["Capacity","100 litres/day"],["Type","ETC"],["Tank","Stainless steel"],["Warranty","5 years"]]},
+{id:5,c:"wh",n:"Solar Water Heater 200 LPD",d:"Larger capacity for big families, hostels and hotels.",p:"From ₹31,000",b:"",s:[["Capacity","200 litres/day"],["Type","ETC"],["Tank","Insulated SS304"],["Warranty","5 years"]]},
+{id:6,c:"wh",n:"FPC Water Heater 150 LPD",d:"Flat plate collector, great for hard-water areas.",p:"From ₹36,000",b:"Low Maintenance",s:[["Capacity","150 litres/day"],["Type","Flat plate"],["Pressure","Supports pressurised"],["Warranty","7 years"]]},
+{id:7,c:"iv",n:"Pure Sine Wave Inverter 1100VA",d:"Reliable backup for fans, lights, TV and Wi-Fi.",p:"From ₹6,200",b:"",s:[["Capacity","1100 VA"],["Output","Pure sine wave"],["Battery","12 V"],["Warranty","2 years"]]},
+{id:8,c:"iv",n:"Solar Hybrid Inverter 3kVA",d:"Works with panels, grid and batteries together.",p:"From ₹38,000",b:"Smart",s:[["Capacity","3 kVA"],["MPPT","Built-in"],["Battery","48 V"],["Warranty","5 years"]]},
+{id:9,c:"iv",n:"On-Grid Solar Inverter 5kW",d:"Feeds solar power to the grid and cuts your bill.",p:"Get quote",b:"",s:[["Capacity","5 kW"],["Type","On-grid"],["Monitoring","Wi-Fi app"],["Warranty","5 years"]]},
+{id:10,c:"bt",n:"Tubular Battery 150Ah",d:"Deep-cycle tubular battery with long backup life.",p:"From ₹13,500",b:"Top Pick",s:[["Capacity","150 Ah / 12 V"],["Type","Tall tubular"],["Life","Up to 5–6 yrs"],["Warranty","36+ months"]]},
+{id:11,c:"bt",n:"Lithium-ion Battery 5kWh",d:"Compact, maintenance-free, ultra-long cycle life.",p:"Get quote",b:"Premium",s:[["Capacity","5 kWh"],["Cycles","6000+"],["Maintenance","None"],["Warranty","10 years"]]},
+{id:12,c:"bt",n:"Solar Gel Battery 200Ah",d:"Built for daily solar charge and discharge cycles.",p:"From ₹22,000",b:"",s:[["Capacity","200 Ah / 12 V"],["Type","VRLA gel"],["Use","Solar systems"],["Warranty","48 months"]]}];
+const T=[["Rajesh Kulkarni","Homeowner","Our 3 kW rooftop system cut the electricity bill from ₹4,500 to under ₹500. The team was prompt and professional."],
+["Sunita Patil","Restaurant owner","Switched to a solar water heater and hybrid inverter. No more power-cut worries and good savings. Highly recommended!"],
+["Anil Deshmukh","Farm owner","Honest advice and fair pricing. Installation was neat and finished in two days. After-sales support is excellent."],
+["Meera Shah","Apartment society","They handled our entire society’s water heaters and battery backup. Smooth work and genuine products."]];
+let cart=[],cur="all",ti=0,timer;
+const $=s=>document.querySelector(s);
+function toast(m,t=""){const e=document.createElement("div");e.className="ty "+t;e.textContent=m;$("#toasts").appendChild(e);setTimeout(()=>{e.style.opacity=0;e.style.transition=".4s";setTimeout(()=>e.remove(),400)},2800)}
+function wa(msg){window.open("https://wa.me/"+PH+"?text="+encodeURIComponent(msg),"_blank","noopener");toast("Opening WhatsApp…","ok")}
+document.querySelectorAll("[data-wa]").forEach(a=>a.onclick=e=>{e.preventDefault();wa(a.dataset.wa)});
+// chips + catalogue
+function chips(){$("#chips").innerHTML=[["all","All"],...Object.entries(cats)].map(([k,v])=>`<button class="chip ${k==cur?"on":""}" data-k="${k}">${v}</button>`).join("");
+document.querySelectorAll(".chip").forEach(b=>b.onclick=()=>{cur=b.dataset.k;chips();render();toast("Showing: "+b.textContent)})}
+function render(){const l=P.filter(p=>cur=="all"||p.c==cur);$("#track").scrollLeft=0;
+$("#track").innerHTML=l.map((p,i)=>`<article class="card" style="animation-delay:${i*50}ms"><div class="ph" style="background:${bg[p.c]}">${p.b?`<span class="badge">${p.b}</span>`:""}${ic[p.c]}</div><div class="cb"><small>${cats[p.c]}</small><h3>${p.n}</h3><p>${p.d}</p><div class="pr">${p.p}</div><div class="ca"><button class="btn b2" data-v="${p.id}">View more</button><button class="btn b1" data-a="${p.id}">+ Enquire</button></div></div></article>`).join("");
+document.querySelectorAll("[data-v]").forEach(b=>b.onclick=()=>view(+b.dataset.v));
+document.querySelectorAll("[data-a]").forEach(b=>b.onclick=()=>add(+b.dataset.a))}
+const sc=d=>$("#track").scrollBy({left:d*305,behavior:"smooth"});
+$("#pl").onclick=()=>sc(-1);$("#pn").onclick=()=>sc(1);
+function view(id){const p=P.find(x=>x.id==id);$("#mp").style.background=bg[p.c];$("#mp").innerHTML=ic[p.c];
+$("#mi").innerHTML=`<small class="tag">${cats[p.c]}</small><h2 style="font-size:1.5rem">${p.n}</h2><p style="color:var(--mu)">${p.d}</p><table>${p.s.map(r=>`<tr><td>${r[0]}</td><td><b>${r[1]}</b></td></tr>`).join("")}</table><div class="pr" style="margin-bottom:14px">${p.p} <small style="color:var(--mu);font-weight:500">· indicative</small></div><div class="row"><button class="btn bw" id="mw">💬 Text on WhatsApp</button><button class="btn b1" id="ma">+ Add to enquiry</button></div>`;
+$("#mo").classList.add("open");$("#mw").onclick=()=>wa(`Hello, I am interested in: ${p.n}. Please share price and availability.`);$("#ma").onclick=()=>add(id);toast("Opened details: "+p.n)}
+$("#mx").onclick=()=>$("#mo").classList.remove("open");$("#mo").onclick=e=>{if(e.target.id=="mo")$("#mo").classList.remove("open")};
+// enquiry
+function add(id){if(cart.includes(id)){toast("Already in your enquiry list","err");return}cart.push(id);upd();toast("Added to enquiry list ✓","ok")}
+function upd(){$("#cnt").textContent=cart.length;$("#dl").innerHTML=cart.length?cart.map(id=>{const p=P.find(x=>x.id==id);return`<div class="di"><span>${p.n}</span><button data-r="${id}">Remove</button></div>`}).join(""):'<p style="color:var(--mu)">Your list is empty. Add products from the catalogue.</p>';
+document.querySelectorAll("[data-r]").forEach(b=>b.onclick=()=>{cart=cart.filter(x=>x!=+b.dataset.r);upd();toast("Removed from list")})}
+$("#enqBtn").onclick=()=>$("#dr").classList.add("open");$("#dx").onclick=()=>$("#dr").classList.remove("open");
+$("#dsend").onclick=()=>{if(!cart.length){toast("Add at least one product first","err");return}wa("Hello! I would like a quote for:\n"+cart.map(id=>"• "+P.find(x=>x.id==id).n).join("\n"))};
+// calculator
+function calc(){const b=+$("#bill").value;$("#bv").textContent="₹"+b.toLocaleString("en-IN");const kw=Math.max(1,Math.round(b/1000*10)/10*0.9),sv=Math.round(b*12*0.85),cost=kw*55000;
+$("#r1").textContent=kw.toFixed(1)+" kW";$("#r2").textContent="₹"+sv.toLocaleString("en-IN");$("#r3").textContent=(cost/sv).toFixed(1)+" yrs";$("#r4").textContent=Math.round(kw*1400*0.8/1000*10)/10+" t"}
+$("#bill").oninput=calc;calc();
+$("#calcWa").onclick=()=>wa(`Hello, my monthly bill is ${$("#bv").textContent}. Suggested ${$("#r1").textContent} solar system. Please share an exact quote.`);
+// testimonials
+$("#ts").innerHTML=T.map(t=>`<div class="t"><div class="tc"><div class="av">${t[0][0]}</div><div class="st">★★★★★</div><q>“${t[2]}”</q><b>${t[0]}</b><br><span style="color:var(--mu)">${t[1]}</span></div></div>`).join("");
+$("#dots").innerHTML=T.map((_,i)=>`<button aria-label="Review ${i+1}"></button>`).join("");
+function go(i){ti=(i+T.length)%T.length;$("#ts").style.transform=`translateX(-${ti*100}%)`;document.querySelectorAll(".dots button").forEach((d,j)=>d.classList.toggle("on",j==ti))}
+document.querySelectorAll(".dots button").forEach((d,i)=>d.onclick=()=>{go(i);start()});
+function start(){clearInterval(timer);timer=setInterval(()=>go(ti+1),5000)}go(0);start();
+// form
+$("#form").onsubmit=e=>{e.preventDefault();const n=$("#fn"),p=$("#fp");let ok=true;
+[n,p].forEach(x=>x.classList.remove("er"));
+if(n.value.trim().length<2){n.classList.add("er");ok=false}
+if(!/^[0-9+\s-]{10,14}$/.test(p.value.trim())){p.classList.add("er");ok=false}
+if(!ok){toast("Please enter a valid name and phone number","err");return}
+wa(`Hello, I am ${n.value.trim()} (${p.value.trim()}). Interested in: ${$("#fi").value}. ${$("#fm").value.trim()}`);toast("Thanks "+n.value.trim()+"! We will reply shortly.","ok");e.target.reset()};
+// ui
+$("#burger").onclick=()=>$("#nav").classList.toggle("open");
+document.querySelectorAll("nav a").forEach(a=>a.onclick=()=>{$("#nav").classList.remove("open")});
+$("#theme").onclick=()=>{const r=document.documentElement,d=r.dataset.theme=="dark"||(!r.dataset.theme&&matchMedia("(prefers-color-scheme:dark)").matches);r.dataset.theme=d?"light":"dark";toast(d?"Light mode on":"Dark mode on")};
+$("#up").onclick=()=>scrollTo({top:0,behavior:"smooth"});
+addEventListener("scroll",()=>{$("#up").classList.toggle("show",scrollY>500);let cur="home";document.querySelectorAll("section").forEach(s=>{if(scrollY>=s.offsetTop-140)cur=s.id});document.querySelectorAll("nav a").forEach(a=>a.classList.toggle("on",a.getAttribute("href")=="#"+cur))});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("v");io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll(".rv").forEach(e=>io.observe(e));
+document.querySelectorAll("[data-n]").forEach(el=>{const t=+el.dataset.n;let c=0;const s=setInterval(()=>{c+=Math.ceil(t/40);if(c>=t){c=t;clearInterval(s)}el.textContent=c.toLocaleString("en-IN")+"+"},35)});
+addEventListener("keydown",e=>{if(e.key=="Escape"){$("#mo").classList.remove("open");$("#dr").classList.remove("open")}});
+chips();render();upd();
+</script>
+</body>
+</html>
